@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,412 · **Forks**: 91 · **Open issues**: 238 · **Contributors**: 42
+- **Stars**: 1,413 · **Forks**: 92 · **Open issues**: 238 · **Contributors**: 42
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 1 | 18 | 8 | 0 | 2 | 24 |
-| last60d | 2026-09-30 | 2 | 30 | 10 | 2 | 4 | 30 |
-| 90d | 2026-08-31 | 2 | 32 | 10 | 3 | 5 | 35 |
-| last180d | 2026-06-02 | 4 | 54 | 10 | 7 | 7 | 58 |
-| 360d | 2025-12-04 | 10 | 100 | 10 | 22 | 36 | 102 |
-| last720d | 2024-12-09 | 18 | 162 | 10 | 48 | 62 | 163 |
+| 30d | 2026-10-31 | 1 | 18 | 8 | 0 | 2 | 24 |
+| last60d | 2026-10-01 | 2 | 30 | 10 | 2 | 4 | 30 |
+| 90d | 2026-09-01 | 2 | 32 | 10 | 3 | 5 | 35 |
+| last180d | 2026-06-03 | 4 | 54 | 10 | 7 | 7 | 58 |
+| 360d | 2025-12-05 | 10 | 100 | 10 | 22 | 36 | 102 |
+| last720d | 2024-12-10 | 18 | 162 | 10 | 48 | 62 | 163 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for gurk-rs lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:05:11Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T10:26:29Z._
