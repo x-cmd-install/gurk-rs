@@ -26,12 +26,12 @@ Total: **13,266** lines of code across **66** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **5.1 / 10**
+Overall score: **5.2 / 10**
 
 Lowest-scoring checks:
 
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## Source
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,413 · **Forks**: 92 · **Open issues**: 238 · **Contributors**: 42
+- **Stars**: 1,414 · **Forks**: 92 · **Open issues**: 239 · **Contributors**: 42
 
 ## Totals (cumulative)
 
-- **Releases**: 32 · **Merged PRs**: 354 · **Open PRs**: 10 · **Closed issues**: 141 · **Open issues**: 97 · **Commits**: 432
+- **Releases**: 32 · **Merged PRs**: 354 · **Open PRs**: 10 · **Closed issues**: 141 · **Open issues**: 98 · **Commits**: 432
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 18 | 8 | 0 | 2 | 24 |
-| last60d | 2026-10-01 | 2 | 30 | 10 | 2 | 4 | 30 |
-| 90d | 2026-09-01 | 2 | 32 | 10 | 3 | 5 | 35 |
-| last180d | 2026-06-03 | 4 | 54 | 10 | 7 | 7 | 58 |
-| 360d | 2025-12-05 | 10 | 100 | 10 | 22 | 36 | 102 |
-| last720d | 2024-12-10 | 18 | 162 | 10 | 48 | 62 | 163 |
+| 30d | 2026-11-01 | 1 | 18 | 8 | 0 | 3 | 24 |
+| last60d | 2026-10-02 | 2 | 30 | 10 | 2 | 4 | 30 |
+| 90d | 2026-09-02 | 2 | 32 | 10 | 3 | 6 | 35 |
+| last180d | 2026-06-04 | 4 | 54 | 10 | 7 | 7 | 58 |
+| 360d | 2025-12-06 | 10 | 100 | 10 | 22 | 37 | 102 |
+| last720d | 2024-12-11 | 18 | 161 | 10 | 48 | 63 | 163 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for gurk-rs lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:26:29Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T19:16:22Z._

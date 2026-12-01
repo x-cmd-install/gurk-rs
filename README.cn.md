@@ -26,12 +26,12 @@ x install gurk-rs
 
 ## OpenSSF Scorecard 评分
 
-总评分: **5.1 / 10**
+总评分: **5.2 / 10**
 
 评分最低的几项:
 
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## 源代码
@@ -47,22 +47,22 @@ x install gurk-rs
 
 ## 流行度
 
-- **Star**: 1,413 · **Fork**: 92 · **开放 issue**: 238 · **贡献者**: 42
+- **Star**: 1,414 · **Fork**: 92 · **开放 issue**: 239 · **贡献者**: 42
 
 ## 累计统计
 
-- **发布数**: 32 · **已合并 PR**: 354 · **开放 PR**: 10 · **已关闭 issue**: 141 · **开放 issue**: 97 · **提交数**: 432
+- **发布数**: 32 · **已合并 PR**: 354 · **开放 PR**: 10 · **已关闭 issue**: 141 · **开放 issue**: 98 · **提交数**: 432
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 18 | 8 | 0 | 2 | 24 |
-| last60d | 2026-10-01 | 2 | 30 | 10 | 2 | 4 | 30 |
-| 90d | 2026-09-01 | 2 | 32 | 10 | 3 | 5 | 35 |
-| last180d | 2026-06-03 | 4 | 54 | 10 | 7 | 7 | 58 |
-| 360d | 2025-12-05 | 10 | 100 | 10 | 22 | 36 | 102 |
-| last720d | 2024-12-10 | 18 | 162 | 10 | 48 | 62 | 163 |
+| 30d | 2026-11-01 | 1 | 18 | 8 | 0 | 3 | 24 |
+| last60d | 2026-10-02 | 2 | 30 | 10 | 2 | 4 | 30 |
+| 90d | 2026-09-02 | 2 | 32 | 10 | 3 | 6 | 35 |
+| last180d | 2026-06-04 | 4 | 54 | 10 | 7 | 7 | 58 |
+| 360d | 2025-12-06 | 10 | 100 | 10 | 22 | 37 | 102 |
+| last720d | 2024-12-11 | 18 | 161 | 10 | 48 | 63 | 163 |
 
 ## Release 资产
 
@@ -84,4 +84,4 @@ gurk-rs 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T10:26:29Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T19:16:23Z._
