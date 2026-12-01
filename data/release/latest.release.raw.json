@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 12391440,
       "digest": "sha256:5e9f3e466834a0ec1a7f03000af7fe97feb54b836ab5c72b77e0eed06ced360e",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-11-27T08:11:03Z",
       "updated_at": "2026-11-27T08:11:04Z",
       "browser_download_url": "https://github.com/boxdot/gurk-rs/releases/download/v0.11.0/gurk-aarch64-apple-darwin.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 15271170,
       "digest": "sha256:fbdde2b0969119c0c0acc645e8abdd3dd45cd08c1cca431ef783d0308f769c57",
-      "download_count": 2,
+      "download_count": 5,
       "created_at": "2026-11-27T08:11:03Z",
       "updated_at": "2026-11-27T08:11:04Z",
       "browser_download_url": "https://github.com/boxdot/gurk-rs/releases/download/v0.11.0/gurk-aarch64-unknown-linux-gnu.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 14714850,
       "digest": "sha256:839c1f0c1e46eb74ba791da723f5bc8638e6707551a4b9bf4edf4f6cfe5fb52b",
-      "download_count": 9,
+      "download_count": 19,
       "created_at": "2026-11-27T08:11:03Z",
       "updated_at": "2026-11-27T08:11:04Z",
       "browser_download_url": "https://github.com/boxdot/gurk-rs/releases/download/v0.11.0/gurk-x86_64-unknown-linux-gnu.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 15734759,
       "digest": "sha256:66ef3c3f5a0669f7b767f9a7498c79b4dd50e6bbfba364f23bf347041cae4027",
-      "download_count": 12,
+      "download_count": 15,
       "created_at": "2026-11-27T08:11:03Z",
       "updated_at": "2026-11-27T08:11:04Z",
       "browser_download_url": "https://github.com/boxdot/gurk-rs/releases/download/v0.11.0/gurk-x86_64-unknown-linux-musl.tar.gz"
@@ -258,11 +258,11 @@
   "body": "### 🚀 Features\r\n\r\n- Display link preview text from incoming messages (#582)\r\n- Add device_name config option (#586)\r\n- Inline image previews (#597)\r\n\r\n### 🐛 Bug Fixes\r\n\r\n- Download attachments and resolve profile names in the background (#594)\r\n- Fail the send when an attachment upload fails (#614)\r\n- Use grapheme clusters for emoji width calculation (#592)\r\n- Don't panic on out-of-range message timestamps (#598)\r\n- Don't panic storing a message with a timestamp above i64::MAX (#599)\r\n- Don't panic on a sync reaction with a read entry without timestamp (#600)\r\n- Reject body ranges whose end overflows (#601)\r\n- Only apply a remote delete from the message's author (#602)\r\n- Only apply an edit from the message's author (#603)\r\n- Drop group messages from senders who are not group members (#604)\r\n- Ignore reactions that are not an emoji (#606)\r\n- Escape markup in the body of desktop notifications (#607)\r\n- Don't let a message overwrite another author's message (#608)\r\n- Copy message text without escape and control characters (#609)\r\n- Upgrade presage -- in particular fixes attachment upload (#619)\r\n\r\n### 📚 Documentation\r\n\r\n- Add [T] typing indicator to help panel (#593)\r\n- Fix README example config (#590)\r\n\r\n### ⚙️ Miscellaneous Tasks\r\n\r\n- Agents are not authors (#620)\r\n\r\n\r\n* @jmserra made their first contribution in #597\r\n* @sean0407 made their first contribution in #590\r\n* @ng572 made their first contribution in #614",
   "reactions": {
     "url": "https://api.github.com/repos/boxdot/gurk-rs/releases/460316174/reactions",
-    "total_count": 3,
+    "total_count": 4,
     "+1": 0,
     "-1": 0,
     "laugh": 0,
-    "hooray": 1,
+    "hooray": 2,
     "confused": 0,
     "heart": 1,
     "rocket": 1,
