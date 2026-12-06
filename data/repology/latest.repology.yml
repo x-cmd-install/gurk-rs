@@ -1,21 +1,34 @@
-- repo: nix_stable_25_11
-  srcname: gurk-rs
-  visiblename: gurk-rs
-  version: 0.6.4
+- repo: pkgsrc_2026_2
+  srcname: chat/gurk
+  binname: gurk
+  visiblename: chat/gurk
+  version: 0.9.3
   origversion: null
   status: outdated
   summary: Signal Messenger client for terminal
   maintainers:
-    - '"^"@regexmail.net'
-  licenses:
-    - AGPL-3.0-only
+    - pkgsrc-users@netbsd.org
+  categories:
+    - chat
+- repo: pkgsrc_2026_3
+  srcname: chat/gurk
+  binname: gurk
+  visiblename: chat/gurk
+  version: 0.10.1
+  origversion: 0.10.1nb1
+  status: outdated
+  summary: Signal Messenger client for terminal
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - chat
 - repo: arch
   subrepo: extra
   srcname: gurk
   binname: gurk
   visiblename: gurk
-  version: 0.10.2
-  origversion: 0.10.2-1
+  version: 0.11.0
+  origversion: 0.11.0-1
   status: newest
   summary: Signal Messenger client for terminal
   licenses:
@@ -38,8 +51,8 @@
   srcname: gurk
   binname: gurk
   visiblename: gurk
-  version: 0.9.3
-  origversion: 0.9.3-r0
+  version: 0.10.2
+  origversion: 0.10.2-r0
   status: outdated
   summary: Signal Messenger client TUI
   licenses:
@@ -49,8 +62,8 @@
   srcname: gurk
   binname: gurk-doc
   visiblename: gurk-doc
-  version: 0.9.3
-  origversion: 0.9.3-r0
+  version: 0.10.2
+  origversion: 0.10.2-r0
   status: outdated
   summary: Signal Messenger client TUI (documentation)
   licenses:
@@ -96,6 +109,17 @@
     - ZLIB
   categories:
     - net-im
+- repo: nix_stable_25_11
+  srcname: gurk-rs
+  visiblename: gurk-rs
+  version: 0.6.4
+  origversion: null
+  status: outdated
+  summary: Signal Messenger client for terminal
+  maintainers:
+    - '"^"@regexmail.net'
+  licenses:
+    - AGPL-3.0-only
 - repo: gentoo_ovl_guru
   srcname: net-im/gurk-rs
   visiblename: net-im/gurk-rs
@@ -121,7 +145,7 @@
 - repo: homebrew
   srcname: gurk
   visiblename: gurk
-  version: 0.10.2
+  version: 0.11.0
   origversion: null
   status: newest
   summary: Signal Messenger client for terminal
@@ -220,7 +244,7 @@
   visiblename: gurk
   version: 0.10.2
   origversion: 0.10.2-1
-  status: newest
+  status: outdated
   summary: Signal Messenger client for terminal
   licenses:
     - AGPL-3.0-only
@@ -229,8 +253,8 @@
   srcname: gurk
   binname: gurk
   visiblename: gurk
-  version: 0.10.2
-  origversion: 0.10.2-1
+  version: 0.11.0
+  origversion: 0.11.0-1
   status: newest
   summary: Signal Messenger client for terminal
   licenses:
@@ -240,8 +264,8 @@
   srcname: gurk
   binname: gurk
   visiblename: gurk
-  version: 0.10.2
-  origversion: 0.10.2-1
+  version: 0.11.0
+  origversion: 0.11.0-1
   status: newest
   summary: Signal Messenger client for terminal
   licenses:
@@ -292,10 +316,24 @@
     - nicknb@posteo.com
   licenses:
     - AGPL-3.0-only
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: gurk-rs
   visiblename: gurk-rs
   version: 0.10.2
+  origversion: null
+  status: outdated
+  summary: Signal Messenger client for terminal
+  maintainers:
+    - '"^"@regexmail.net'
+    - wavy-wisdom-volley@duck.com
+    - nicknb@posteo.com
+    - faukah@github
+  licenses:
+    - AGPL-3.0-only
+- repo: nix_unstable
+  srcname: gurk-rs
+  visiblename: gurk-rs
+  version: 0.11.0
   origversion: null
   status: newest
   summary: Signal Messenger client for terminal
@@ -306,48 +344,13 @@
     - faukah@github
   licenses:
     - AGPL-3.0-only
-- repo: parabola
-  subrepo: extra
-  srcname: gurk
-  binname: gurk
-  visiblename: gurk
-  version: 0.10.2
-  origversion: 0.10.2-1
-  status: newest
-  summary: Signal Messenger client for terminal
-  licenses:
-    - AGPL-3.0-only
-- repo: pkgsrc_2026_2
-  srcname: chat/gurk
-  binname: gurk
-  visiblename: chat/gurk
-  version: 0.9.3
-  origversion: null
-  status: outdated
-  summary: Signal Messenger client for terminal
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - chat
-- repo: pkgsrc_2026_3
-  srcname: chat/gurk
-  binname: gurk
-  visiblename: chat/gurk
-  version: 0.10.1
-  origversion: 0.10.1nb1
-  status: outdated
-  summary: Signal Messenger client for terminal
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - chat
 - repo: pkgsrc_current
   srcname: chat/gurk
   binname: gurk
   visiblename: chat/gurk
   version: 0.10.2
   origversion: null
-  status: newest
+  status: outdated
   summary: Signal Messenger client for terminal
   maintainers:
     - pkgsrc-users@netbsd.org
@@ -357,7 +360,7 @@
   srcname: gurk
   binname: gurk
   visiblename: gurk
-  version: 0.10.2
+  version: 0.11.0
   origversion: null
   status: newest
   summary: Signal messenger client for terminal
@@ -367,8 +370,8 @@
   srcname: gurk
   binname: gurk
   visiblename: gurk
-  version: 0.10.2
-  origversion: 0.10.2-1.fcrawhide
+  version: 0.11.0
+  origversion: 0.11.0-1.fcrawhide
   status: newest
   summary: Signal Messenger client for terminal
   maintainers:
@@ -381,8 +384,8 @@
   srcname: gurk
   binname: gurk
   visiblename: gurk
-  version: 0.10.2
-  origversion: 0.10.2-1.fcrawhide
+  version: 0.11.0
+  origversion: 0.11.0-1.fcrawhide
   status: newest
   summary: Signal Messenger client for terminal
   maintainers:
@@ -395,8 +398,8 @@
   srcname: gurk
   binname: gurk-debuginfo
   visiblename: gurk-debuginfo
-  version: 0.10.2
-  origversion: 0.10.2-1.fcrawhide
+  version: 0.11.0
+  origversion: 0.11.0-1.fcrawhide
   status: newest
   summary: Debug information for package gurk
   maintainers:
@@ -409,8 +412,8 @@
   srcname: gurk
   binname: gurk-debuginfo
   visiblename: gurk-debuginfo
-  version: 0.10.2
-  origversion: 0.10.2-1.fcrawhide
+  version: 0.11.0
+  origversion: 0.11.0-1.fcrawhide
   status: newest
   summary: Debug information for package gurk
   maintainers:
@@ -423,8 +426,8 @@
   srcname: gurk
   binname: gurk-debugsource
   visiblename: gurk-debugsource
-  version: 0.10.2
-  origversion: 0.10.2-1.fcrawhide
+  version: 0.11.0
+  origversion: 0.11.0-1.fcrawhide
   status: newest
   summary: Debug sources for package gurk
   maintainers:
@@ -437,8 +440,8 @@
   srcname: gurk
   binname: gurk-debugsource
   visiblename: gurk-debugsource
-  version: 0.10.2
-  origversion: 0.10.2-1.fcrawhide
+  version: 0.11.0
+  origversion: 0.11.0-1.fcrawhide
   status: newest
   summary: Debug sources for package gurk
   maintainers:
