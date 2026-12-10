@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 1 | 6 | 5 | 0 | 4 | 24 |
-| last60d | 2026-10-10 | 2 | 25 | 9 | 0 | 5 | 25 |
-| 90d | 2026-09-10 | 2 | 32 | 10 | 2 | 7 | 35 |
-| last180d | 2026-06-12 | 4 | 49 | 10 | 6 | 8 | 56 |
-| 360d | 2025-12-14 | 10 | 100 | 10 | 21 | 36 | 99 |
-| last720d | 2024-12-19 | 18 | 161 | 10 | 47 | 64 | 162 |
+| 30d | 2026-11-10 | 1 | 6 | 5 | 0 | 4 | 24 |
+| last60d | 2026-10-11 | 2 | 25 | 9 | 0 | 5 | 25 |
+| 90d | 2026-09-11 | 2 | 32 | 10 | 2 | 7 | 35 |
+| last180d | 2026-06-13 | 4 | 49 | 10 | 6 | 8 | 56 |
+| 360d | 2025-12-15 | 10 | 99 | 10 | 21 | 36 | 99 |
+| last720d | 2024-12-20 | 18 | 161 | 10 | 47 | 64 | 162 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for gurk-rs lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:25:24Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T16:15:32Z._
