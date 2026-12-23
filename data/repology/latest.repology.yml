@@ -1,27 +1,36 @@
-- repo: pkgsrc_2026_2
-  srcname: chat/gurk
-  binname: gurk
-  visiblename: chat/gurk
-  version: 0.9.3
+- repo: nix_stable_25_11
+  srcname: gurk-rs
+  visiblename: gurk-rs
+  version: 0.6.4
   origversion: null
   status: outdated
   summary: Signal Messenger client for terminal
   maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - chat
-- repo: pkgsrc_2026_3
-  srcname: chat/gurk
-  binname: gurk
-  visiblename: chat/gurk
-  version: 0.10.1
-  origversion: 0.10.1nb1
+    - '"^"@regexmail.net'
+  licenses:
+    - AGPL-3.0-only
+- repo: nix_stable_24_11
+  srcname: gurk-rs
+  visiblename: gurk-rs
+  version: 0.5.1
+  origversion: null
   status: outdated
   summary: Signal Messenger client for terminal
   maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - chat
+    - '"^"@regexmail.net'
+  licenses:
+    - AGPL-3.0-only
+- repo: nix_stable_25_05
+  srcname: gurk-rs
+  visiblename: gurk-rs
+  version: 0.6.4
+  origversion: null
+  status: outdated
+  summary: Signal Messenger client for terminal
+  maintainers:
+    - '"^"@regexmail.net'
+  licenses:
+    - AGPL-3.0-only
 - repo: arch
   subrepo: extra
   srcname: gurk
@@ -52,7 +61,7 @@
   binname: gurk
   visiblename: gurk
   version: 0.10.2
-  origversion: 0.10.2-r0
+  origversion: 0.10.2-r2
   status: outdated
   summary: Signal Messenger client TUI
   licenses:
@@ -63,7 +72,7 @@
   binname: gurk-doc
   visiblename: gurk-doc
   version: 0.10.2
-  origversion: 0.10.2-r0
+  origversion: 0.10.2-r2
   status: outdated
   summary: Signal Messenger client TUI (documentation)
   licenses:
@@ -80,7 +89,7 @@
   binname: gurk-rs
   visiblename: net-im/gurk-rs
   version: 0.6.1
-  origversion: 0.6.1_15
+  origversion: 0.6.1_16
   status: outdated
   summary: Signal Messenger client for terminal
   maintainers:
@@ -109,17 +118,6 @@
     - ZLIB
   categories:
     - net-im
-- repo: nix_stable_25_11
-  srcname: gurk-rs
-  visiblename: gurk-rs
-  version: 0.6.4
-  origversion: null
-  status: outdated
-  summary: Signal Messenger client for terminal
-  maintainers:
-    - '"^"@regexmail.net'
-  licenses:
-    - AGPL-3.0-only
 - repo: gentoo_ovl_guru
   srcname: net-im/gurk-rs
   visiblename: net-im/gurk-rs
@@ -242,9 +240,9 @@
   srcname: gurk
   binname: gurk
   visiblename: gurk
-  version: 0.10.2
-  origversion: 0.10.2-1
-  status: outdated
+  version: 0.11.0
+  origversion: 0.11.0-1
+  status: newest
   summary: Signal Messenger client for terminal
   licenses:
     - AGPL-3.0-only
@@ -274,28 +272,6 @@
   srcname: gurk-rs
   visiblename: gurk-rs
   version: 0.4.3
-  origversion: null
-  status: outdated
-  summary: Signal Messenger client for terminal
-  maintainers:
-    - '"^"@regexmail.net'
-  licenses:
-    - AGPL-3.0-only
-- repo: nix_stable_24_11
-  srcname: gurk-rs
-  visiblename: gurk-rs
-  version: 0.5.1
-  origversion: null
-  status: outdated
-  summary: Signal Messenger client for terminal
-  maintainers:
-    - '"^"@regexmail.net'
-  licenses:
-    - AGPL-3.0-only
-- repo: nix_stable_25_05
-  srcname: gurk-rs
-  visiblename: gurk-rs
-  version: 0.6.4
   origversion: null
   status: outdated
   summary: Signal Messenger client for terminal
@@ -344,12 +320,36 @@
     - faukah@github
   licenses:
     - AGPL-3.0-only
+- repo: pkgsrc_2026_2
+  srcname: chat/gurk
+  binname: gurk
+  visiblename: chat/gurk
+  version: 0.9.3
+  origversion: null
+  status: outdated
+  summary: Signal Messenger client for terminal
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - chat
+- repo: pkgsrc_2026_3
+  srcname: chat/gurk
+  binname: gurk
+  visiblename: chat/gurk
+  version: 0.10.1
+  origversion: 0.10.1nb1
+  status: outdated
+  summary: Signal Messenger client for terminal
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - chat
 - repo: pkgsrc_current
   srcname: chat/gurk
   binname: gurk
   visiblename: chat/gurk
   version: 0.10.2
-  origversion: null
+  origversion: 0.10.2nb1
   status: outdated
   summary: Signal Messenger client for terminal
   maintainers:
@@ -366,6 +366,8 @@
   summary: Signal messenger client for terminal
   maintainers:
     - gouranga.das.khulna@gmail.com
+  categories:
+    - Communication
 - repo: terra_rawhide
   srcname: gurk
   binname: gurk
