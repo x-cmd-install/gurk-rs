@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,431 · **Forks**: 93 · **Open issues**: 241 · **Contributors**: 42
+- **Stars**: 1,432 · **Forks**: 93 · **Open issues**: 241 · **Contributors**: 42
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 1 | 3 | 5 | 0 | 4 | 1 |
-| last60d | 2026-10-25 | 1 | 18 | 13 | 0 | 6 | 24 |
-| 90d | 2026-09-25 | 2 | 30 | 14 | 2 | 7 | 30 |
-| last180d | 2026-06-27 | 4 | 45 | 14 | 6 | 9 | 56 |
-| 360d | 2025-12-29 | 10 | 99 | 14 | 21 | 36 | 98 |
-| last720d | 2025-01-03 | 17 | 154 | 14 | 47 | 64 | 154 |
+| 30d | 2026-11-25 | 1 | 3 | 5 | 0 | 4 | 1 |
+| last60d | 2026-10-26 | 1 | 18 | 13 | 0 | 6 | 24 |
+| 90d | 2026-09-26 | 2 | 30 | 14 | 2 | 7 | 30 |
+| last180d | 2026-06-28 | 4 | 45 | 14 | 6 | 9 | 56 |
+| 360d | 2025-12-30 | 10 | 99 | 14 | 21 | 36 | 98 |
+| last720d | 2025-01-04 | 17 | 154 | 14 | 47 | 63 | 153 |
 
 ## Release assets
 
@@ -75,16 +75,6 @@ Lowest-scoring checks:
 | [gurk-x86_64-unknown-linux-gnu.tar.gz](https://github.com/boxdot/gurk-rs/releases/download/v0.11.0/gurk-x86_64-unknown-linux-gnu.tar.gz) | 14.0 MiB | `native/linux/x64/glibc` |
 | [gurk-x86_64-unknown-linux-musl.tar.gz](https://github.com/boxdot/gurk-rs/releases/download/v0.11.0/gurk-x86_64-unknown-linux-musl.tar.gz) | 15.0 MiB | `native/linux/x64/musl` |
 
-## Distribution status
-
-Reported by **34** distros on [repology.org](https://repology.org/project/gurk-rs). **13** are ✅ on the latest upstream release, **16** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.11.0` | ✅ latest |
-| Homebrew | `0.11.0` | ✅ latest |
-| Nix unstable | `0.11.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for gurk-rs lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `gurk-rs` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -94,4 +84,4 @@ Install metadata for gurk-rs lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:55:59Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:30:23Z._
